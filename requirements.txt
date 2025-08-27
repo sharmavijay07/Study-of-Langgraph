@@ -1,0 +1,5 @@
+langgraph
+langchain_community
+langchain_groq
+dotenv
+langchain_google_genai
